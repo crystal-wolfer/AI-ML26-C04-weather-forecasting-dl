@@ -30,6 +30,12 @@ models/**/*.joblib
 models/**/*.onnx
 models/**/*.ckpt
 
+# Google Drive Desktop temporary sync files
+.tmp.drivelocal/
+.tmp.driveupload/
+*.tmp.drivelocal
+*.tmp.driveupload
+
 # OS
 .DS_Store
 Thumbs.db
