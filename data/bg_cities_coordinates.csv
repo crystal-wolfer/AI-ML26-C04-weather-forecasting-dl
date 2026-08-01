@@ -1,0 +1,289 @@
+city,lat,lng,country,iso2
+Sofia,42.6979,23.3217,Bulgaria,BG
+Plovdiv,42.1434,24.751,Bulgaria,BG
+Varna,43.2114,27.9111,Bulgaria,BG
+Burgas,42.503,27.4702,Bulgaria,BG
+Stara Zagora,42.4333,25.65,Bulgaria,BG
+Ruse,43.8445,25.9539,Bulgaria,BG
+Sliven,42.6833,26.3333,Bulgaria,BG
+Pleven,43.4167,24.6167,Bulgaria,BG
+Pazardzhik,42.1935,24.3328,Bulgaria,BG
+Shumen,43.2746,26.9349,Bulgaria,BG
+Pernik,42.6,23.033,Bulgaria,BG
+Haskovo,41.933,25.567,Bulgaria,BG
+Veliko Tarnovo,43.0787,25.6283,Bulgaria,BG
+Dobrich,43.5667,27.8333,Bulgaria,BG
+Blagoevgrad,42.0227,23.0975,Bulgaria,BG
+Kazanlak,42.617,25.4,Bulgaria,BG
+Asenovgrad,42.0167,24.8667,Bulgaria,BG
+Kardzhali,41.65,25.367,Bulgaria,BG
+Kyustendil,42.2797,22.687,Bulgaria,BG
+Vratsa,43.2121,23.5444,Bulgaria,BG
+Yambol,42.4833,26.5,Bulgaria,BG
+Gabrovo,42.8742,25.3178,Bulgaria,BG
+Targovishte,43.25,26.583,Bulgaria,BG
+Vidin,43.9887,22.8741,Bulgaria,BG
+Razgrad,43.5409,26.5288,Bulgaria,BG
+Svishtov,43.6113,25.3569,Bulgaria,BG
+Montana,43.4086,23.2257,Bulgaria,BG
+Silistra,44.1092,27.2654,Bulgaria,BG
+Dupnitsa,42.265,23.1185,Bulgaria,BG
+Dimitrovgrad,42.05,25.6,Bulgaria,BG
+Lovech,43.1348,24.7115,Bulgaria,BG
+Smolyan,41.583,24.7,Bulgaria,BG
+Botevgrad,42.9,23.78,Bulgaria,BG
+Gotse Delchev,41.5667,23.7333,Bulgaria,BG
+Petrich,41.3981,23.2069,Bulgaria,BG
+Rakovski,42.3,24.9667,Bulgaria,BG
+Gorna Oryahovitsa,43.1304,25.7041,Bulgaria,BG
+Aytos,42.7,27.25,Bulgaria,BG
+Elin Pelin,42.6667,23.6,Bulgaria,BG
+Isperih,43.7204,26.8281,Bulgaria,BG
+Stamboliyski,42.133,24.533,Bulgaria,BG
+Kozloduy,43.7756,23.7246,Bulgaria,BG
+Kostinbrod,42.817,23.217,Bulgaria,BG
+Nesebar,42.6595,27.7247,Bulgaria,BG
+Lom,43.8254,23.2374,Bulgaria,BG
+Sadovo,42.1333,24.9333,Bulgaria,BG
+Peshtera,42.033,24.3,Bulgaria,BG
+Rakitovo,41.9898,24.0866,Bulgaria,BG
+Pomorie,42.5569,27.6405,Bulgaria,BG
+Novi Iskar,42.8226,23.3538,Bulgaria,BG
+Bankya,42.7069,23.1472,Bulgaria,BG
+Razlog,41.8865,23.468,Bulgaria,BG
+Bozhurishte,42.75,23.2,Bulgaria,BG
+Rudozem,41.4875,24.8486,Bulgaria,BG
+Sopot,42.65,24.75,Bulgaria,BG
+Krichim,42.05,24.4667,Bulgaria,BG
+Aksakovo,43.2608,27.8159,Bulgaria,BG
+Beloslav,43.1937,27.7067,Bulgaria,BG
+Lyaskovets,43.1081,25.7132,Bulgaria,BG
+Lozen,42.6,23.4833,Bulgaria,BG
+Devnya,43.218,27.558,Bulgaria,BG
+Bistritsa,42.5861,23.36,Bulgaria,BG
+Septemvri,42.2164,24.125,Bulgaria,BG
+Sveti Vlas,42.7138,27.7577,Bulgaria,BG
+Zlatograd,41.3805,25.0947,Bulgaria,BG
+Aydemir,44.0978,27.1691,Bulgaria,BG
+Kazichene,42.6667,23.4667,Bulgaria,BG
+Madan,41.4992,24.9397,Bulgaria,BG
+Kostandovo,42.0235,24.113,Bulgaria,BG
+Dolna Banya,42.3,23.767,Bulgaria,BG
+Perushtitsa,42.05,24.55,Bulgaria,BG
+Trud,42.2321,24.7246,Bulgaria,BG
+Vladaya,42.6333,23.2,Bulgaria,BG
+Rudnik,42.626,27.4868,Bulgaria,BG
+Parvenets,42.0745,24.663,Bulgaria,BG
+Ravda,42.6434,27.6783,Bulgaria,BG
+Topolchane,42.6513,26.4278,Bulgaria,BG
+Marten,43.9204,26.0848,Bulgaria,BG
+Novi Han,42.6057,23.5926,Bulgaria,BG
+Ignatievo,43.2483,27.7783,Bulgaria,BG
+Debelets,43.0446,25.6247,Bulgaria,BG
+Breznitsa,41.6719,23.658,Bulgaria,BG
+Nedelino,41.4597,25.077,Bulgaria,BG
+Kalipetrovo,44.0861,27.2505,Bulgaria,BG
+Pancharevo,42.5915,23.4093,Bulgaria,BG
+Rogosh,42.1818,24.8646,Bulgaria,BG
+Bukovlak,43.4439,24.6156,Bulgaria,BG
+Voluyak,42.7727,23.2429,Bulgaria,BG
+Brestovitsa,42.0839,24.592,Bulgaria,BG
+Topoli,43.2183,27.8214,Bulgaria,BG
+Parvomay,41.4007,23.1383,Bulgaria,BG
+German,42.6097,23.4106,Bulgaria,BG
+Malo Konare,42.199,24.4312,Bulgaria,BG
+Kran,42.6661,25.3801,Bulgaria,BG
+Koynare,43.3557,24.1436,Bulgaria,BG
+Nikolovo,43.8573,26.0929,Bulgaria,BG
+Kableshkovo,42.6601,27.568,Bulgaria,BG
+Krumovo,42.0857,24.8209,Bulgaria,BG
+Slavyanovo,43.4652,24.8722,Bulgaria,BG
+Banya,41.8826,23.5227,Bulgaria,BG
+Aheloy,42.6457,27.6495,Bulgaria,BG
+Vetren,42.2803,24.0472,Bulgaria,BG
+Chepintsi,42.7578,23.4256,Bulgaria,BG
+Sotirya,42.6909,26.4035,Bulgaria,BG
+Kalekovets,42.2364,24.8238,Bulgaria,BG
+Buhovo,42.7638,23.5658,Bulgaria,BG
+Dolna Oryahovitsa,43.1565,25.7391,Bulgaria,BG
+Skutare,42.1782,24.8417,Bulgaria,BG
+Dorkovo,42.0488,24.1331,Bulgaria,BG
+Kamenar,43.2493,27.8999,Bulgaria,BG
+Parvomaytsi,43.153,25.6521,Bulgaria,BG
+Kurtovo Konare,42.093,24.4998,Bulgaria,BG
+Glozhene,43.6892,23.8081,Bulgaria,BG
+Enina,42.6675,25.4091,Bulgaria,BG
+Koprinka,42.6323,25.3309,Bulgaria,BG
+Tsaratsovo,42.2027,24.6875,Bulgaria,BG
+Svetovrachane,42.7819,23.3838,Bulgaria,BG
+Petarch,42.8437,23.148,Bulgaria,BG
+Obzor,42.8191,27.8811,Bulgaria,BG
+Aleko Konstantinovo,42.1452,24.289,Bulgaria,BG
+Dragichevo,42.6043,23.1391,Bulgaria,BG
+Krushare,42.5629,26.3822,Bulgaria,BG
+Voyvodinovo,42.1999,24.7942,Bulgaria,BG
+Kokalyane,42.5833,23.4167,Bulgaria,BG
+Mramor,42.7863,23.2727,Bulgaria,BG
+Ivaylo,42.2249,24.3304,Bulgaria,BG
+Batanovtsi,42.6006,22.9553,Bulgaria,BG
+Ognyanovo,42.1475,24.4139,Bulgaria,BG
+Musomishta,41.5531,23.7476,Bulgaria,BG
+Draganovo,43.2228,25.7468,Bulgaria,BG
+Startsevo,41.4269,25.0568,Bulgaria,BG
+Graf Ignatievo,42.2818,24.7329,Bulgaria,BG
+Novo Selo,42.1043,24.4835,Bulgaria,BG
+Glavinitsa,42.1574,24.3088,Bulgaria,BG
+Zheleznitsa,42.5333,23.3667,Bulgaria,BG
+Negovan,42.7695,23.4041,Bulgaria,BG
+Kostievo,42.179,24.6235,Bulgaria,BG
+Buzovgrad,42.5819,25.3713,Bulgaria,BG
+Busmantsi,42.6759,23.4327,Bulgaria,BG
+Chernogorovo,42.272,24.4011,Bulgaria,BG
+Sinitovo,42.148,24.3765,Bulgaria,BG
+Konstantinovo,43.1627,27.7806,Bulgaria,BG
+Uzundzhovo,41.9631,25.6558,Bulgaria,BG
+Kilifarevo,42.9943,25.6205,Bulgaria,BG
+Polikrayshte,43.1807,25.6199,Bulgaria,BG
+Lesnovo,42.6431,23.6402,Bulgaria,BG
+Kosharitsa,42.7516,27.6907,Bulgaria,BG
+Studena,42.5439,23.1209,Bulgaria,BG
+Kraynitsi,42.3199,23.2012,Bulgaria,BG
+Lazhnitsa,41.6191,23.677,Bulgaria,BG
+Mokrishte,42.1765,24.2936,Bulgaria,BG
+Ravno Pole,42.6664,23.5264,Bulgaria,BG
+Resen,43.1958,25.5591,Bulgaria,BG
+Samoranovo,42.2655,23.1583,Bulgaria,BG
+Mirovyane,42.7833,23.3,Bulgaria,BG
+Yahinovo,42.2888,23.1423,Bulgaria,BG
+Divotino,42.6555,23.0496,Bulgaria,BG
+Govedare,42.15,24.4976,Bulgaria,BG
+Lyuben Karavelovo,43.3428,27.7756,Bulgaria,BG
+Zvanichevo,42.1904,24.2507,Bulgaria,BG
+Seliminovo,42.6434,26.1526,Bulgaria,BG
+Ezerovo,43.2018,27.7671,Bulgaria,BG
+Kolarovo,41.3639,23.1045,Bulgaria,BG
+Kornitsa,41.6395,23.6775,Bulgaria,BG
+Rakovski,43.6011,26.4641,Bulgaria,BG
+Samovodene,43.1389,25.6105,Bulgaria,BG
+Ovoshtnik,42.5774,25.4466,Bulgaria,BG
+Balgarovo,42.6201,27.3059,Bulgaria,BG
+Hadzhidimitrovo,42.6735,25.3507,Bulgaria,BG
+Kukorevo,42.4477,26.5331,Bulgaria,BG
+Sheynovo,42.6859,25.3154,Bulgaria,BG
+Orizare,42.7498,27.6204,Bulgaria,BG
+Chervena Voda,43.8056,26.0989,Bulgaria,BG
+Kavrakirovo,41.4354,23.1668,Bulgaria,BG
+Kermen,42.5003,26.259,Bulgaria,BG
+Bachevo,41.9216,23.4528,Bulgaria,BG
+Rudartsi,42.5809,23.1677,Bulgaria,BG
+Karnalovo,41.4634,23.2236,Bulgaria,BG
+Grivitsa,43.4132,24.7054,Bulgaria,BG
+Tankovo,42.6946,27.6496,Bulgaria,BG
+Basarbovo,43.7763,25.9508,Bulgaria,BG
+Kladnitsa,42.568,23.1796,Bulgaria,BG
+Dzhulyunitsa,43.1374,25.9017,Bulgaria,BG
+Ostrovo,43.6853,26.607,Bulgaria,BG
+Merichleri,42.1329,25.4993,Bulgaria,BG
+Veselinovo,42.5329,26.5448,Bulgaria,BG
+Dolni Bogrov,42.7,23.5,Bulgaria,BG
+Slokoshtitsa,42.2633,22.7019,Bulgaria,BG
+Trivoditsi,42.1358,24.4661,Bulgaria,BG
+Benkovski,42.2082,24.6499,Bulgaria,BG
+Krepost,42.0081,25.59,Bulgaria,BG
+Bistritsa,42.2393,23.1575,Bulgaria,BG
+Marinka,42.4015,27.4821,Bulgaria,BG
+Ravnets,42.5145,27.2405,Bulgaria,BG
+Zvezditsa,43.1538,27.8372,Bulgaria,BG
+Krivina,42.6833,23.4667,Bulgaria,BG
+Maglen,42.7273,27.3702,Bulgaria,BG
+Sandrovo,43.9327,26.1149,Bulgaria,BG
+Pasarel,42.5333,23.5,Bulgaria,BG
+Kichevo,43.2741,27.9609,Bulgaria,BG
+Stratsin,42.7726,27.471,Bulgaria,BG
+Dobroslavtsi,42.8167,23.2833,Bulgaria,BG
+Morozovo,42.5749,25.3152,Bulgaria,BG
+Shipka,42.7127,25.3332,Bulgaria,BG
+Vinogradets,42.2861,24.1302,Bulgaria,BG
+Marchaevo,42.5995,23.1703,Bulgaria,BG
+Galabets,42.7689,27.5287,Bulgaria,BG
+Karageorgievo,42.7357,27.1845,Bulgaria,BG
+Karabunar,42.2622,24.1715,Bulgaria,BG
+Yana,42.7265,23.5555,Bulgaria,BG
+Radilovo,42.0803,24.3078,Bulgaria,BG
+Tsarev Brod,43.3307,27.0114,Bulgaria,BG
+Razhitsa,42.7826,27.3955,Bulgaria,BG
+Stozher,43.45,27.8167,Bulgaria,BG
+Gorni Bogrov,42.7167,23.5333,Bulgaria,BG
+Yabalkovo,42.0699,25.4411,Bulgaria,BG
+Zaychar,42.778,27.1697,Bulgaria,BG
+Dzherman,42.2263,23.0811,Bulgaria,BG
+Patalenitsa,42.122,24.2022,Bulgaria,BG
+Yabalchevo,42.7946,27.254,Bulgaria,BG
+Katina,42.8433,23.3194,Bulgaria,BG
+Voysil,42.2167,24.6333,Bulgaria,BG
+Gorski Izvor,42.0214,25.425,Bulgaria,BG
+Novo Selo,43.8022,26.1932,Bulgaria,BG
+Cherven Breg,42.3103,23.1742,Bulgaria,BG
+Staliyska Mahala,43.7365,23.1614,Bulgaria,BG
+Malevo,41.858,25.6301,Bulgaria,BG
+Saraya,42.2511,24.3203,Bulgaria,BG
+Sandanski,41.5681,23.2823,Bulgaria,BG
+Samokov,42.33,23.55,Bulgaria,BG
+Velingrad,42.0167,24,Bulgaria,BG
+Nova Zagora,42.483,26.017,Bulgaria,BG
+Ruen,42.8,27.283,Bulgaria,BG
+Popovo,43.3496,26.227,Bulgaria,BG
+Harmanli,41.9333,25.9,Bulgaria,BG
+Panagyurishte,42.5031,24.1839,Bulgaria,BG
+Parvomay,42.1,25.2167,Bulgaria,BG
+Svilengrad,41.767,26.2,Bulgaria,BG
+Karnobat,42.65,26.983,Bulgaria,BG
+Byala Slatina,43.467,23.933,Bulgaria,BG
+Karlovo,42.642,24.8082,Bulgaria,BG
+Svoge,42.96,23.35,Bulgaria,BG
+Teteven,42.917,24.267,Bulgaria,BG
+Sevlievo,43.0207,25.0945,Bulgaria,BG
+Ihtiman,42.433,23.817,Bulgaria,BG
+Troyan,42.8915,24.7105,Bulgaria,BG
+Mezdra,43.15,23.7,Bulgaria,BG
+Balchik,43.4233,28.142,Bulgaria,BG
+Kavarna,43.4361,28.3394,Bulgaria,BG
+Kotel,42.8832,26.45,Bulgaria,BG
+Radnevo,42.3,25.933,Bulgaria,BG
+Momchilgrad,41.533,25.417,Bulgaria,BG
+Garmen,41.6,23.8167,Bulgaria,BG
+Sozopol,42.4187,27.6943,Bulgaria,BG
+Novi Pazar,43.35,27.2,Bulgaria,BG
+Tvarditsa,42.7,25.9,Bulgaria,BG
+Straldzha,42.6,26.683,Bulgaria,BG
+Sungurlare,42.7669,26.7831,Bulgaria,BG
+Chirpan,42.1981,25.3304,Bulgaria,BG
+Pavel Banya,42.6,25.2,Bulgaria,BG
+Ardino,41.5833,25.1333,Bulgaria,BG
+Radomir,42.5457,22.9623,Bulgaria,BG
+Etropole,42.8333,24,Bulgaria,BG
+Kaloyanovo,42.35,24.733,Bulgaria,BG
+Bansko,41.8385,23.4888,Bulgaria,BG
+Veliki Preslav,43.1667,26.8167,Bulgaria,BG
+Hisarya,42.5,24.7,Bulgaria,BG
+Provadia,43.1694,27.4428,Bulgaria,BG
+Berkovitsa,43.2371,23.1251,Bulgaria,BG
+Maglizh,42.6,25.55,Bulgaria,BG
+Dolni Dabnik,43.4,24.4333,Bulgaria,BG
+Knezha,43.4931,24.0806,Bulgaria,BG
+Kameno,42.567,27.3,Bulgaria,BG
+Belitsa,41.95,23.5667,Bulgaria,BG
+Saedinenie,42.2667,24.55,Bulgaria,BG
+Elhovo,42.172,26.5694,Bulgaria,BG
+Topolovgrad,42.085,26.337,Bulgaria,BG
+Tsarevo,42.1669,27.85,Bulgaria,BG
+Avren,43.1139,27.6693,Bulgaria,BG
+Pavlikeni,43.2375,25.3074,Bulgaria,BG
+Sredets,42.3475,27.1789,Bulgaria,BG
+Lukovit,43.2102,24.1629,Bulgaria,BG
+Valchedram,43.6956,23.445,Bulgaria,BG
+Levski,43.3592,25.1358,Bulgaria,BG
+Bratsigovo,42.017,24.367,Bulgaria,BG
+Dospat,41.6436,24.1597,Bulgaria,BG
+Tutrakan,44.039,26.6194,Bulgaria,BG
+Omurtag,43.1069,26.4198,Bulgaria,BG

@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Environment variables
+.env
+
+# Raw data
+data/raw/*
+!data/raw/.gitkeep
+
+# Model artifacts - keep small params/metrics JSON, ignore large binaries
+models/**/*.pkl
+models/**/*.pt
+models/**/*.pth
+models/**/*.h5
+models/**/*.joblib
+models/**/*.onnx
+models/**/*.ckpt
+
+# OS
+.DS_Store
+Thumbs.db
