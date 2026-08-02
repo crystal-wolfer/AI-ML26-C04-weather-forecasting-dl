@@ -21,14 +21,6 @@ ENV/
 data/raw/*
 !data/raw/.gitkeep
 
-# Model artifacts - keep small params/metrics JSON, ignore large binaries
-models/**/*.pkl
-models/**/*.pt
-models/**/*.pth
-models/**/*.h5
-models/**/*.joblib
-models/**/*.onnx
-models/**/*.ckpt
 
 # Google Drive Desktop temporary sync files
 .tmp.drivelocal/
