@@ -1,0 +1,36 @@
+params:
+- dvclive/gru128_win21_neighbors_2026-08-04_v1/params.yaml
+- dvclive/gru128_win21_neighbors_2026-08-04__v2/params.yaml
+- dvclive/gru128_win21_neighbors_2026-08-04_v2/params.yaml
+- dvclive/gru64_win7_neighbors_2026-08-06_v3/params.yaml
+- dvclive/gru64_win21_neighbors_2026-08-06_v6/params.yaml
+- dvclive/gru32_win14_neighbors_2026-08-06_v8/params.yaml
+- dvclive/gru32_win21_neighbors_2026-08-07_v10/params.yaml
+- dvclive/gru32_win21_neighbors_minmax_2026-08-08_v11/params.yaml
+metrics:
+- dvclive/gru128_win21_neighbors_2026-08-04_v1/metrics.json
+- dvclive/gru128_win21_neighbors_2026-08-04__v2/metrics.json
+- dvclive/gru128_win21_neighbors_2026-08-04_v2/metrics.json
+- dvclive/gru64_win7_neighbors_2026-08-06_v3/metrics.json
+- dvclive/gru64_win21_neighbors_2026-08-06_v6/metrics.json
+- dvclive/gru32_win14_neighbors_2026-08-06_v8/metrics.json
+- dvclive/gru32_win21_neighbors_2026-08-06_v9/metrics.json
+- dvclive/gru32_win21_neighbors_2026-08-07_v10/metrics.json
+- dvclive/gru32_win21_neighbors_minmax_2026-08-08_v11/metrics.json
+plots:
+- dvclive/gru128_win21_neighbors_2026-08-04_v1/plots/metrics:
+    x: step
+- dvclive/gru128_win21_neighbors_2026-08-04__v2/plots/metrics:
+    x: step
+- dvclive/gru128_win21_neighbors_2026-08-04_v2/plots/metrics:
+    x: step
+- dvclive/gru64_win7_neighbors_2026-08-06_v3/plots/metrics:
+    x: step
+- dvclive/gru64_win21_neighbors_2026-08-06_v6/plots/metrics:
+    x: step
+- dvclive/gru32_win14_neighbors_2026-08-06_v8/plots/metrics:
+    x: step
+- dvclive/gru32_win21_neighbors_2026-08-07_v10/plots/metrics:
+    x: step
+- dvclive/gru32_win21_neighbors_minmax_2026-08-08_v11/plots/metrics:
+    x: step
